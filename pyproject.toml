@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mp3-player"
+version = "0.1.0"
+description = "Reusable Python components for MP3/audio playback (no UI) for vldesign projects"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Viorel Lupu" }]
+keywords = ["audio", "mp3", "components", "services"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+qt = ["PyQt6>=6.7"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mp3_player*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
